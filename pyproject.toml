@@ -15,7 +15,7 @@ dependencies = []
 keywords = ["system-prompt", "prompt-engineering", "llm", "promptfoo", "evals", "mcp"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "ruff==0.17.1", "build>=1.2,<2", "twine>=6,<8", "jsonschema>=4.23,<5"]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "ruff==0.17.8", "build>=1.2,<2", "twine>=6,<8", "jsonschema>=4.23,<5"]
 mcp = ["mcp>=2.3,<3"]
 
 [project.urls]
@@ -38,7 +38,7 @@ testpaths = ["tests"]
 addopts = "-ra"
 
 [tool.ruff]
-required-version = "==0.17.1"
+required-version = ">=0.17.1,<0.18"
 target-version = "py310"
 line-length = 100
 
